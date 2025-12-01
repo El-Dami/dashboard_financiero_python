@@ -22,7 +22,7 @@ Practicar el uso de librerías de análisis de datos, estructuración de código
 - Gráficos de evolución temporal.  
 - Exportación automática a Excel y PDF.
 
-## 👨‍💻 Autor
+## Autor
 **el_Dami**  
 Desarrollador en formación | Python · Java · Kotlin · SQL  
 [LinkedIn](https://linkedin.com/in/damipica) | 
